@@ -1,3 +1,0 @@
-interface ITEM {
-    KEY key();
-}
